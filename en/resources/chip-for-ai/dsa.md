@@ -1,5 +1,6 @@
 ## Domain-specific Accelerators
 
+- [Altera–WNC AI-RAN Research Platform](https://www.altera.com/newsroom/altera-wnc-mimo-ai-ran-6g-nvidia) (2026-12-01, backfill) — Uses Agilex 7 and Olympia Bridge for a 32T32R O-RU real-time datapath, feeding FPGA telemetry into NVIDIA AI/ML training and inference for waveform, beamforming, and spectrum research; availability is planned for H1 2027.
 - [Atik](https://github.com/AhmedZeer/atik) (2026) — An open-source Rocket Chip RoCC accelerator that executes matrix multiplication and streaming online-softmax attention on one shared fixed-point MAC mesh, passes its FireSim cycle-level tests, and separately reports Sky130 layout area. [Paper](https://arxiv.org/abs/2611.09522)
 - [AWS Trainium3SR](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip) (2026) — Pairs Trainium3 with a new SRAM chip for low-latency inference, demonstrating model–hardware co-design with Ergo; entered limited preview on December 1, with further capacity and model support planned.
 - [Cross-Domain Matrix Engine](https://arxiv.org/abs/2611.03503) (2026) — Reconfigures a systolic array into a tensor-style reduction per operation so one engine can serve small signal-processing matrices and large DNN matrix multiplications; the structure is checked on a Zynq-7020 FPGA and in ASAP 7 nm synthesis.

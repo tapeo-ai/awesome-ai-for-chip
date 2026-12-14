@@ -14,6 +14,7 @@
 - [ReasoningV](https://github.com/BUAA-CLab/ReasoningV)（2025） — 先用 LoRA 学习 Verilog 基础，再以通过仿真的代码及对应推理轨迹做全参数微调，并按题目难度选择推理方式。 [论文](https://arxiv.org/abs/2504.14560)
 - [RF-Agent (RFIC)](https://github.com/Nina-nina123/RF-Agent)（2026） — 从 RF 教材蒸馏问答与推理数据，对 Llama / Qwen 小型语言模型做 SFT，并比较不同 RAG 方法。 [论文](https://arxiv.org/abs/2607.18772)
 - [ScaleRTL](https://arxiv.org/abs/2506.05566)（2025） — NVIDIA 用 DeepSeek-R1 生成的长链推理数据微调 R1-Distill-Qwen-32B，并通过推理期反思与自纠错延长 RTL 推理。
+- [SiliconCoder](https://arxiv.org/abs/2612.09384)（2026-12-06，补录） — 以软件功能知识树定位数据缺口，对 Qwen3.8-27B 先蒸馏经验证的 Kimi K3 轨迹，再用模型自身通过验证的解答和修复轨迹做全参数微调，覆盖 RTL、VHDL、SPICE 与规则脚本。
 - [SiliconMind-V1](https://github.com/AS-SiliconMind/SiliconMind-V1)（2026） — 将多 agent 生成和自纠错轨迹蒸馏进 Qwen、OLMo 等模型，通过两轮 SFT 学习 RTL 生成与调试。 [论文](https://arxiv.org/abs/2603.08719)
 - [VeriThoughts](https://github.com/wilyub/VeriThoughts)（2025） — 利用 Verilog 形式等价反馈构建训练数据，并对 Qwen 系列进行推理 SFT。 [论文](https://arxiv.org/abs/2505.20302)
 - [VHDLBench](https://arxiv.org/abs/2610.28676)（2026） — 用开源 VHDL 与转换后的 Verilog 数据，对 DeepSeek-Coder 等五种 7B 模型做 QLoRA 微调，并分别评估语法/综合、功能仿真与 Zynq FPGA 原型。
@@ -28,6 +29,7 @@
 - [Alpha-RTL / TTT-RTL](https://arxiv.org/abs/2606.05253)（2026） — 针对每个 RTL 设计在测试时更新模型参数，结合树搜索与语法、仿真、PPA 奖励优化实现。
 - [AutoC2V](https://arxiv.org/abs/2611.10824)（2026-11-08，补录） — 用真实综合的 C++/RTL/QoR 配对数据对 Qwen3-Coder-30B-A3B-Instruct 做 SFT 与 GRPO，以功能仿真门控和 QoR 预测奖励学习延迟或资源导向的 Verilog 生成。
 - [BUFFALO](https://research.nvidia.com/labs/electronic-design-automation/publication/lu2025buffalo/)（2025） — NVIDIA 与 Georgia Tech 微调预训练 T5-Large，联合生成缓冲树结构与位置，再通过网级和全芯片级 GRPO 优化 PPA。 [论文](https://gtcad.gatech.edu/www/papers/Hsiao-ICCAD25.pdf)
+- [CheckmateRTL](https://arxiv.org/abs/2612.17179)（2026） — 对 Qwen3.5-9B / Qwen3.6-27B 做教师轨迹 SFT 与六类可验证奖励 RL，以隐藏网表突变同时训练 testbench 激励和功能检查；公开模型、数据及 Verilator 版评测。 [模型与数据](https://huggingface.co/collections/AI-Institute-BSC/checkmatertl)
 - [ChipMATE](https://github.com/zhongkaiyu/ChipMATE)（2026） — 分别训练 Verilog 与 Python 参考模型 agent，再用交叉验证驱动的 X-GRPO 学习多轮协作生成 RTL。 [论文](https://arxiv.org/abs/2605.12857)
 - [ChipSeek](https://github.com/rong-hash/chipseek)（2026） — 先做推理冷启动 SFT，再通过 CDPO 将仿真、综合与 PPA 反馈用于强化学习，兼顾功能正确性和设计质量。 [论文](https://aclanthology.org/2026.acl-long.1154/)
 - [CodeV-R1 / QiMeng-CodeV-R1](https://github.com/IPRC-DIP/CodeV-R1)（2025） — 通过自动 testbench 筛选训练数据，先蒸馏推理能力，再用自适应 DAPO 优化 Verilog 生成。 [论文](https://arxiv.org/abs/2505.24183) [数据](https://huggingface.co/datasets/zhuyaoyu/CodeV-R1-dataset)

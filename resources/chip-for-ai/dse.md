@@ -6,6 +6,7 @@
 - [CHIA](https://github.com/ucb-bar/chia)（2026） — 用工作流图和可扩展运行时组织 AI 驱动的硬件/软件协同设计实验，示例覆盖 RTL、gem5 对齐、微架构实现和关键路径优化。 [论文](https://arxiv.org/abs/2606.27350)
 - [CriticNPU](https://github.com/bruno686/CriticNPU)（2026） — 用在线校准的 Roofline critic 在仿真前筛选 NPU 配置、在仿真后解释 prefill/decode 瓶颈，再指导 LLM 架构规划；公开 NeuSim、搜索实现与实验工具。 [论文](https://arxiv.org/abs/2611.24733)
 - [Formulaic](https://arxiv.org/abs/2610.39380)（2026） — 由 agent 逐步构造软硬件协同优化问题，求解器搜索、验证器和测量检查结果；以独立的 GB10 实测、Ventus 仿真与证明复用实验研究各环节。
+- [HarnessArch](https://arxiv.org/abs/2612.09503v2)（2026-12-06，补录） — 从自然语言需求检索架构知识并进行对抗审查，选择架构族与模拟器，再用执行反馈构建 DSE 流程，将贝叶斯优化与需求、搜索历史引导的 LLM 提案结合。
 - [IMPACT](https://arxiv.org/abs/2610.39040)（2026） — 以遗传搜索和约束感知修复探索非整除 tiling 的加速器映射，将不可行候选修复为可行映射，覆盖灵活架构与受限 CIM 架构。
 - [KD-DSE](https://arxiv.org/abs/2611.22411)（2026-11-17，补录） — 把架构知识检索、瓶颈诊断与五状态受约束 agent 接入 gem5–McPAT，以两阶段策略分配有限微架构仿真预算；代码计划录用后开放。
 - [MiracleGro / BLOOM](https://arxiv.org/abs/2611.26517)（2026） — 将 BOOM 微架构修改、周期级 RTL profiling、综合面积与关键路径反馈纳入 agent 循环；最终用 FireSim 验证完整 SPEC CPU2017，并结合 Sky130 综合频率估计执行时间收益。
@@ -18,11 +19,15 @@
 
 - [Accel-Sim](https://accel-sim.github.io/) — 对 GPU 等可编程加速器进行轨迹驱动仿真与实机校验，配合功耗模型研究新架构及 AI workload。
 - [Agent-Synthesized DRAM Latency Models](https://arxiv.org/abs/2611.38375)（2026-11-28，补录） — 在 Ramulator 2/ChampSim harness 中让 agent 生成可读的即时响应延迟模型，以周期级 oracle、请求轨迹和合成流量迭代修正；研究跨模拟器与 DRAM 配置迁移，写请求仍是主要误差源。
+- [ArcoSim](https://arxiv.org/abs/2612.17039)（2026） — 以 RTX 3070 Ti Laptop 的微基准测量校准 Vulkan-Sim 光追模型，让 agent 根据误差提出机制修改，并用未向其开放的工作负载验收；支持 glTF 多帧动画仿真。
+- [AUTOPERF](https://arxiv.org/abs/2612.12769)（2026） — 让 agent 从 RTL 证据构建可执行 Arch Event Graph，显式表示指令推进、资源约束与时序归属，由确定性检查和 gem5 执行，再以轨迹定位误差并校准 CPU 性能模型。
 - [FoldSim](https://arxiv.org/abs/2611.26472)（2026） — 将层次 RTL 实例折叠到共享 FPGA 逻辑，保留独立状态并以静态调度和外部 HBM 扩展容量，在单张 Alveo V80 上进行大规模周期精确仿真。
 - [GenZ](https://github.com/abhibambhaniya/GenZ-LLM-Analyzer)（2024） — 分析不同 LLM 推理场景下的算力、存储和通信需求，探索模型特征与平台设计参数的关系。 [论文](https://arxiv.org/abs/2406.01698)
 - [LLMCompass](https://github.com/PrincetonUniversity/LLMCompass)（2024） — 用模型执行、硬件映射与面积成本模型评估 LLM 推理平台，支持芯片参数及系统配置探索。 [论文](https://arxiv.org/abs/2312.03134)
 - [MAESTRO](https://github.com/maestro-project/maestro) — 以数据流与 tiling 描述分析 DNN 加速器的数据复用、性能和硬件成本。
 - [Naviq](https://github.com/UIUC-ChenLab/Naviq)（2026） — 面向 AMD Versal 类 FPGA SoC 的开源周期级模拟器，用 C++ 建模硬化 CPU、内存和 AXI NoC，并通过 Verilator 接入自定义加速器。 [论文](https://arxiv.org/abs/2611.02023)
+- [PHASE](https://arxiv.org/abs/2612.14123)（2026） — 结合物理信息神经网络初始化与灵敏度解析模型，估计 SRAM、RRAM 和 FeFET 电流型 CiM 的互连寄生、器件非线性和漂移对 DNN 精度的影响，用于跨层 DSE。
+- [Prism (Accelerator Cost Models)](https://arxiv.org/abs/2612.10324)（2026） — 用特征–模型图组织解析、混合与黑盒性能预测器，先由数值工具筛选精度达标的快速模型，再按未解决误差调用 LLM 诊断瓶颈并选择补充仿真。
 - [SCALE-Sim v3](https://github.com/scalesim-project/scale-sim-v3)（2025） — 对指定网络和脉动阵列配置进行周期级仿真，输出时序、内存带宽与访存轨迹。 [v3 论文](https://arxiv.org/abs/2504.15377)
 - [Timeloop / Accelergy](https://timeloop.csail.mit.edu/) — 用工作负载、架构和映射描述探索张量加速器设计空间，并估计性能、数据搬运、能耗与面积。 [代码](https://github.com/NVlabs/timeloop) [相关代码](https://github.com/Accelergy-Project/accelergy) [格式](https://timeloop.csail.mit.edu/v4/input-formats/design)
 - [WaferTetris](https://arxiv.org/abs/2611.18527)（2026） — 将 FPGA 布局布线思路用于晶圆级加速器的自由形状算子映射，结合吞吐模型和受约束路由，在 Cerebras WSE-3 上研究 LLM 解码与 stencil 的布局利用率。

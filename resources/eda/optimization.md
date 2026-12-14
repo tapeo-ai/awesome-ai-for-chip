@@ -5,6 +5,7 @@
 - [Clock-Mesh GNN Surrogate](https://arxiv.org/abs/2611.01473)（2026） — 用图网络代理 SPICE，预测时钟网格在片上变异下的延迟、slew、skew 和功耗，并据此搜索缓冲方案。
 - [DeepGate4](https://github.com/zyzheng17/DeepGate4-ICLR-25)（2025） — 结合 GNN 编码器和稀疏图 Transformer，以门级和图级多任务监督学习大规模 AIG 的功能与结构表示。 [论文](https://arxiv.org/abs/2502.01681)
 - [L2P](https://arxiv.org/abs/2611.38565)（2026-11-28，补录） — 先从版图与寄生提取数据学习实现图和物理量，再用少量带 testbench 的版图后仿真标签对齐电路 QoR，减少模拟版图质量预测的昂贵监督需求。
+- [MFL-HLS](https://arxiv.org/abs/2612.10283)（2026） — 联合学习 HLS、综合后与实现后的跨阶段 QoR 关系，以多保真 GNN 预测资源和性能并筛选 Pareto 配置；研究包含 15 个设计的约 2.9 万组配置。
 - [Multimodal Thermal Solver for 3DICs](https://doi.org/10.1109/MLCAD65511.2025.11189201)（2025） — UMD 与 Synopsys 结合分块热响应学习、多模态映射和线性叠加，预测不同芯片尺寸与功率分布下的热场。 [技术演讲](https://www.ieee-edps.com/archives/2025/c/0400chang.pdf)
 - [Pieceformer](https://arxiv.org/abs/2506.15907)（2025） — Georgia Tech 与 Cadence 结合消息传递、分区图 Transformer 和对比自监督学习，衡量网表相似性并复用设计划分经验。
 - [TRACE](https://github.com/zyzheng17/TRACE_DAC26)（2026） — 用按逻辑层级计算的 Transformer 编码 RTL 和网表，通过功能偏移预测与对比学习获得电路表示。 [论文](https://arxiv.org/abs/2509.21886) [数据](https://huggingface.co/datasets/zyzheng23/TRACE_dataset)
@@ -15,6 +16,7 @@
 - [Beyond Equivalence](https://arxiv.org/abs/2612.01783)（2026） — 将逐周期等价契约放宽为任务输入输出正确性，让 agent 搜索调度、访存顺序与架构；在固定工作负载上分别优化面积–运行时间、能耗与数据搬运代价。
 - [DiffScope](https://arxiv.org/abs/2611.27035)（2026） — 将候选的在线面积轨迹与基准 RTL 的完整综合轨迹配对，以校准下界提前停止无竞争力的综合运行，减少 agent RTL 搜索的评估开销而无需训练预测器。
 - [LLM-Assisted RTL Clock Gating](https://arxiv.org/abs/2611.29461)（2026-11-22，补录） — 按用户选择的 Idle、Typical 或 Peak 工作负载定位低效门控寄存器，由四类 agent 改写 RTL，仅接受等价且满足面积、时序约束的综合后降功耗改动。
+- [OptiLean](https://arxiv.org/abs/2612.16515)（2026） — 要求 agent 同时提交硬件实现与 Lean 证明，由可信门控重新翻译并按固定规格验收；以层次契约组合验证计算阵列功能和最坏完成时间界，项目提供浏览器模拟器，完整代码待发布。 [项目](https://github.com/huawei-csl/optilean)
 - [PRISM](https://arxiv.org/abs/2611.11051)（2026-11-08，补录） — 用综合结果训练成对排序奖励模型，结合不确定性与候选多样性分配 Design Compiler 调用预算，以编译和仿真筛选 LLM 改写并维护 PPA Pareto 档案。
 - [RTL–Synthesis Co-Optimization](https://arxiv.org/abs/2611.29582)（2026） — 用区域图表示和 PPA 反馈训练高斯过程，以贝叶斯优化和 LLM 路由器选择修改 RTL 或综合算法，再将区域改动整合到设计。
 - [SynAct](https://arxiv.org/abs/2608.12751)（2026） — 读取实时综合报告和工具知识，闭环选择命令并优化时序及 PPA。
@@ -34,12 +36,14 @@
 - [Flow-Matching Global Routing](https://arxiv.org/abs/2611.02304)（2026-11-02，补录） — 用 flow matching 预测全局布线代价图，再以受约束 A* 连接多端网络，研究线长、过孔与拥塞约束下的搜索和跨规模泛化。
 - [GRADPlace](https://arxiv.org/abs/2611.27287)（2026-11-20，补录） — 把概率加权候选布线表示为随单元移动的线段，将静电布线目标的梯度传回单元坐标，以布线反馈改善可布通性。
 - [LEGO-Size](https://research.nvidia.com/labs/electronic-design-automation/publication/lu2025ispd/)（2025） — NVIDIA 对库单元序列进行专用 Transformer 自监督预训练和监督学习，再用 GPU 可微时序分析优化门尺寸。 [论文](https://research.nvidia.com/labs/electronic-design-automation/papers/yichen_LEGO_ispd25.pdf)
+- [NeuralSkeleton](https://arxiv.org/abs/2612.13547)（2026） — 用生成模型从引脚网络预测连接热图，解码布线骨架与锚点后进行启发式细化，以构建线长较短的直角 Steiner 最小树形网络。
 - [OpenROAD AutoTuner](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/tree/master/tools/AutoTuner) — 通过分布式超参数搜索自动调节 RTL-to-GDS 流程参数，并收集 PPA 指标。
 - [Physics-Grounded Graph Agents for DRC](https://github.com/RainsunYe/DRC-Agent)（2026） — 用依赖图界定跨区域修复范围，检索验证过的成功与失败经验，再从兼容图选择联合修复组合；LLM 规划与确定性几何执行分离，提交前做全版图联合验证。 [论文](https://arxiv.org/abs/2612.05220)
 - [PILOT-Agent](https://arxiv.org/abs/2611.37032)（2026） — 把物理设计阶段配置前缀构成蒙特卡洛搜索树，由 LLM 提议、代理模型筛选和 Pareto 档案分配全流程执行预算，搜索干净且可行的多目标方案。
 - [qLevelPlace](https://arxiv.org/abs/2611.04019)（2026） — 将 RSFQ 电路的逻辑门与 splitter 分阶段布局，用时序感知的二次代价惩罚长互连；在基准电路上相对 qPlace 平均达到 2.65 倍时钟频率，并减少 51% 面积。
 - [Reverse Seam-Carving](https://github.com/ABKGroup/ReverseSeamcarving)（2026-11-21，补录） — 在固定芯片面积与利用率下预置贯穿核心的低密度空白带，以单次参考运行校准 SeamGain 参数选择，并在 OpenROAD/ASAP7 中评估布线后线长。 [论文](https://arxiv.org/abs/2611.28511)
 - [TAPCO-G](https://arxiv.org/abs/2611.13931)（2026） — 由外层 agent 调整或改写时序修复策略，内层以 STA 锚定图模型和分级功耗估计筛选候选，再用实际物理实现反馈优化布局后功耗与时序。
+- [ThermoAgent](https://arxiv.org/abs/2612.09327)（2026-12-06，补录） — 将对齐的布局、功率和温度图及模块测量交给多模态 LLM，诊断热点后提出 3D floorplan 修改，由热仿真逐步验证，并把有效搜索经验整理为自然语言策略。
 
 ## Analog Circuit Design
 
