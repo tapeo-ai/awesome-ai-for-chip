@@ -60,3 +60,4 @@ description: "RTL、验证、PPA、物理设计、长流程和模拟电路评测
 - [Long-Horizon Analog Design Bench](https://arxiv.org/abs/2609.33356)（2026） — 以 SKY130/ngspice 下的长时设计任务评估模拟/混合信号 agent，验收范围是原理图级电气指标。
 - [NetlistBench](https://arxiv.org/abs/2608.12197)（2026） — 以确定性结构 oracle 检验 SPICE 网表识别、编辑、层次操作及等价判断。
 - [Razavi-Bench](https://github.com/Arcadia-1/razavi-bench)（2026-11-16，补录） — 用 Razavi 的 50 道多模态模拟电路题评测无工具分析，由 GPT-6 Luna 按参考答案和量规评分，公开题目、模型答案及评分；考察电路推理而非设计签核。 [论文](https://arxiv.org/abs/2611.20935)
+- [SiliconEye](https://arxiv.org/abs/2612.09904)（2026） — 以设计图、论文文字和参考 RTL 交叉关联硬件图像，构建 100 项可客观评分的框图、FSM 与波形问题，并用图像退化实验检查模型是否依赖视觉证据。

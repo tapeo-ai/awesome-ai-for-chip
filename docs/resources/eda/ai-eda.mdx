@@ -12,6 +12,7 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 - [AMD Ross](https://github.com/Xilinx/ross-ai-assistant)（2026） — AMD 的 FPGA/SoC agent skills 与示例，通过 MCP 连接 Vivado，覆盖 RTL 仿真、时序分析、HLS 优化和板上调试。 [MCP 与工具下载](https://www.amd.com/en/support/downloads/ross-agentic-ai.html)
 - [Decision-Guided RTL Generation](https://arxiv.org/abs/2611.28667)（2026-11-21，补录） — 以专用决策模型选择何时生成 testbench、修复或重新生成 RTL，再结合仿真结果和模型评分选取候选，研究固定候选预算下的正确性与推理成本。
 - [FPGA-GEN](https://arxiv.org/abs/2611.25351)（2026） — 用显式任务契约和有界工具反馈生成、选择与修复 HLS C，以协同仿真、Vivado 综合和器件适配检查筛选候选，并保留同一 RTL 的验收证据。
+- [GENIE](https://arxiv.org/abs/2612.15051)（2026） — 固定 Coyote v2 shell 接口，先澄清自然语言规格，再让 agent 根据仿真与性能反馈迭代 RTL/HLS kernel，最后在 Alveo U55C 上部分重配置并用同一 host 软件验收。
 - [HLSClaw](https://github.com/gjskywalker/HLSClaw)（2026） — 把 HLS 代码重构和 directive 搜索做成可执行 skills，由 agent 根据综合反馈编排；在真实 HLS 基准上相对 ScaleHLS 取得 1.98 倍几何平均延迟提升。 [论文](https://arxiv.org/abs/2611.02784)
 - [Kolpona](https://arxiv.org/abs/2611.33973)（2026） — 在 Qwen3.5-4B 与 Qwen3.8-27B 上结合闭式神经元权重编辑、独立任务 testbench 筛选和推理期工具调用；权重编辑不使用梯度训练，最终候选按规格与仿真选择。
 - [Layered Formal Guidance](https://arxiv.org/abs/2611.30766)（2026） — 把形式属性作为自然语言规格与 RTL 的中间语义层，依次补充规格、检查属性一致性，并利用反例修正生成代码。
@@ -25,12 +26,16 @@ AI EDA 将模型接入芯片设计与验证，组织工具调用、设计上下�
 
 - [Agentic UVM Testbench Synthesis](https://arxiv.org/abs/2611.16202)（2026） — 从编码接口、协议与覆盖意图的 Verification Manifest 生成 UVM testbench，以分类编译诊断和覆盖缺口双闭环修复，作者在 AMBA 桥接等案例中保留人工纠正。
 - [ARGUS](https://arxiv.org/abs/2611.26815)（2026-11-20，补录） — 从规格和 SVA 提取模块契约，按覆盖缺口密度选择聚类或局部修复，生成带黄金 scoreboard 的定向测试，并以形式证明支持不可达覆盖点排除。
+- [AssertLLM-Agent](https://arxiv.org/abs/2612.12814)（2026） — 把 testplan、SVA 生成和形式验证、覆盖率、突变反馈组成迭代闭环，再将成功轨迹整理成可复用 skills；分别评估 RTL 生成前的断言与已有 RTL 的验证改进。
+- [Axilicon](https://arxiv.org/abs/2612.18767)（2026） — 在 LibreLane 旁将 Yosys RTL 与 SKY130 门级网表转成 Lean 4 模型，用精化证明连接规格、门级和布线后网表，并显式建模时钟、异步复位及跨时钟域采样的不确定性。
 - [Back-to-the-Future (BTTF)](https://arxiv.org/abs/2610.06790)（2026） — 把仿真波形存入 SQLite，让 agent 根据自然语言查询信号，并关联对应版本的 RTL。
 - [ChipXplore](https://github.com/scale-lab/ChipXplore)（2025） — 把 PDK 库与物理设计数据分别组织成 SQL 和图数据库，支持自然语言查询和探索。
 - [EvoPath](https://arxiv.org/abs/2611.39308v2)（2026-11-29，补录） — 用多视图网表分析和 agent 记忆恢复 SRAM 功能意图，以差分仿真、SAT 证明与 SAT 引导 SPICE 检查晶体管级假路径；数字路径与模拟节点采用不同证据。
+- [EvoSVA](https://github.com/WBChe/EvoSVA)（2026） — 从规格拆出验证义务，迭代比较 SVA 候选的语法、形式验证与覆盖率，再将成功和失败轨迹整理成生成 skills；完整评估依赖 JasperGold。 [论文](https://arxiv.org/abs/2612.10971)
 - [GI-RTL-Fuzz](https://arxiv.org/abs/2610.38489)（2026） — 以 BNF 语法覆盖引导 LLM 生成 RTL，对 Verilator、Icarus Verilog 和 ModelSim 做差分测试，定位 lint 与仿真输出不一致。
 - [Gradus](https://arxiv.org/abs/2612.03410)（2026） — 将难命中的功能覆盖目标分解为契约约束的路径点，用仿真实现片段、局部 BMC 求解紧约束跳转，并将验证过的刺激片段存入 Kernel Memory 跨目标复用。
 - [GRODE-RTL](https://arxiv.org/abs/2611.25661)（2026） — 从可疑寄存器提取单时钟级扇入锥，将网表节点映射回源码并按依赖距离压缩上下文，帮助工具型 agent 修复跨代码区域的 RTL 故障。
+- [HierAssert](https://arxiv.org/abs/2612.08845)（2026-12-05，补录） — 把架构规格逐层分解为功能职责与 RTL 行为约束，通过 SAT 契约组合和反例反馈寻找约束缺口，分别检查可证明性、覆盖率和突变检出。
 - [LASER](https://arxiv.org/abs/2612.02483)（2026-11-25，补录） — 让 LLM 引导触发缺陷测试的启发式变异，构造通过与失败执行谱，再以 SBFL 可疑度约束语义重排序，结合执行证据和代码语义定位 RTL 缺陷语句。
 - [LeanHardware](https://arxiv.org/abs/2612.05355v2)（2026） — 先执行 LeanSpec 模型并通过设计者反馈澄清规格，再将生成的 Verilog 确定性解析为 LeanRTL，构造 Lean 检查的精化证明；分别报告功能通过率与周期级、事务级证明完成率。
 - [MicroAssert](https://arxiv.org/abs/2611.24872)（2026） — 从 CPU RTL 识别微架构功能区域，以结构化契约生成局部与跨区域断言，再用形式证明及覆盖反馈扩展验证范围。

@@ -5,6 +5,7 @@ description: "面向 AI 工作负载的专用加速器、模型专用芯片和�
 
 ## Domain-specific Accelerators
 
+- [Altera–WNC AI-RAN Research Platform](https://www.altera.com/newsroom/altera-wnc-mimo-ai-ran-6g-nvidia)（2026-12-01，补录） — 用 Agilex 7 与 Olympia Bridge 执行 32T32R O-RU 实时数据路径，将 FPGA 遥测接入 NVIDIA AI/ML 训练推理，支持波形、波束与频谱优化研究；平台计划于 2027 年上半年提供。
 - [Atik](https://github.com/AhmedZeer/atik)（2026） — 开源 Rocket Chip RoCC 加速器，用共享定点 MAC mesh 执行矩阵乘和流式在线 softmax 注意力，在 FireSim 周期仿真中通过其基准测试，并单独报告 Sky130 版图面积。 [论文](https://arxiv.org/abs/2611.09522)
 - [AWS Trainium3SR](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)（2026） — 将 Trainium3 与新 SRAM 芯片配合用于低延迟推理，结合 Ergo 模型展示模型–硬件协同设计；12 月 1 日进入有限预览，更多容量与模型适配仍在后续计划中。
 - [Cross-Domain Matrix Engine](https://arxiv.org/abs/2611.03503)（2026） — 让脉动阵列按操作重构为张量式归约，兼顾小规模信号处理矩阵和大规模 DNN 矩阵乘；结构在 Zynq-7020 FPGA 与 ASAP 7 nm 综合中验证。
