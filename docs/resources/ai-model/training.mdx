@@ -40,8 +40,10 @@ description: "按继续预训练、监督微调与推理蒸馏、表示学习、
 - [CodeV-R1 / QiMeng-CodeV-R1](https://github.com/IPRC-DIP/CodeV-R1)（2025） — 通过自动 testbench 筛选训练数据，先蒸馏推理能力，再用自适应 DAPO 优化 Verilog 生成。 [论文](https://arxiv.org/abs/2505.24183) [数据](https://huggingface.co/datasets/zhuyaoyu/CodeV-R1-dataset)
 - [CovR](https://arxiv.org/abs/2609.19189)（2026） — 从覆盖率反馈生成推理与激励数据，先做 SFT，再用 GRPO 训练高覆盖率 testbench 生成模型。
 - [OriGent](https://github.com/Henry-Jessie/origent)（2026-11-28，补录） — 从硬件仓库合并 PR 构建 18,257 个可执行任务，以验证过的 DeepSeek-V4.1 Flash 轨迹对 Qwen3.6-35B-A3B 做长上下文 SFT，再用跨仓库筛选任务进行在线 GRPO；公开任务、容器与模型入口。 [论文](https://arxiv.org/abs/2611.38637)
+- [Post-Synthesis Clock-Constraint Repair](https://arxiv.org/abs/2612.30219)（2026） — 向 SDC 注入缺陷，用 GPT-5.4 调用规格检索和 STA 工具的修复轨迹微调 Qwen3-8B，再以约束检查和规格一致性做 RL，分别验收两项目标。
 - [RTL-Interact](https://arxiv.org/abs/2610.41225)（2026） — 基于 Qwen3-8B/32B，以 CodeV-R1 数据和 DeepSeek-V3.2 工具交互轨迹分阶段 SFT，再用 PAPO 强化学习联合训练 RTL 生成、检查与修复。
 - [RTLSeek](https://arxiv.org/abs/2603.27630)（2026） — 在 SFT 后分阶段进行 GRPO 训练，用 EDA 反馈和 AST 多样性奖励兼顾功能正确与不同实现方式。
+- [RTLStrategist](https://arxiv.org/abs/2612.28436)（2026） — 只训练 Qwen2.5-Coder-3B-Instruct 策略规划器，用 RTL-BenchLS 初始策略和修订样本做 SFT，再用单字段对照执行的 GRPO-CFA 学习何时根据 EDA 反馈改写工作流。 [代码](https://github.com/IWIN-xCPS/RTLStrategist)
 - [SAFTAC](https://arxiv.org/abs/2611.08543)（2026） — 用 10 类模拟电路的规格、测试平台和参考网表构建 8626 个仿真任务，对 Qwen3-8B 等模型做分阶段 SFT，再用仿真反馈做强化微调，以生成和修正模拟电路。
 - [SDCoder](https://arxiv.org/abs/2611.39330)（2026-11-29，补录） — 以 61,826 个验证样本对 Qwen2.5-Coder-14B-Instruct 做 LoRA SFT 和 OpenSTA 奖励 GRPO，再针对低召回约束类型注入完整参考脚本与回放数据；SDCBench-X 按执行后的约束状态评测 140 项任务。
 - [SLIC](https://arxiv.org/abs/2611.13452)（2026） — 以 Qwen3.5-4B 为主模型，用电路 XML、相对尺寸动作和仿真奖励进行 SFT 与多轮 GRPO，结合有效性门控和奖励引导的 rollout 延续学习模拟电路尺寸优化。
@@ -49,3 +51,4 @@ description: "按继续预训练、监督微调与推理蒸馏、表示学习、
 - [VeriPrefer](https://github.com/CatIIIIIIII/VeriPrefer)（2025） — 把 testbench 执行结果转成代码偏好对，在 SFT 后用 DPO 提高 Verilog 生成的功能正确性。 [论文](https://arxiv.org/abs/2504.15804) [数据](https://huggingface.co/datasets/LLM-EDA/pyra_tb)
 - [VeriReason](https://github.com/NellyW8/VeriReason)（2025） — 先做推理数据 SFT，再用 testbench 与代码结构反馈进行 GRPO 训练，提升 RTL 生成和自检查能力。 [论文](https://arxiv.org/abs/2505.11849) [数据](https://huggingface.co/collections/AI4EDA-CASE/verireason)
 - [VeriRL](https://github.com/ZJU-OmniAI/VeriRL)（2025） — 交替进行 SFT 与 Reinforce++，用 testbench 监督训练奖励模型，并通过轨迹重评分和样本平衡改进 RTL 生成。 [论文](https://arxiv.org/abs/2508.18462) [数据](https://huggingface.co/datasets/tttboy/Veribench-53K)
+- [VeriTune](https://arxiv.org/abs/2612.15841)（2026-12-10，补录） — 以 Yosys 综合成败为 KTO 偏好信号，在 Qwen2.5-7B、Qwen2.5-Coder-7B 与 Llama-3.1-8B 上结合自身失败样本和跨模型样本学习可综合 RTL。

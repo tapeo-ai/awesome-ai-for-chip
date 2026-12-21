@@ -24,6 +24,7 @@ description: "RTL、验证、PPA、物理设计、长流程和模拟电路评测
 - [ICCAD 2026 — Regression Failure Bucketing](https://www.iccad-contest.org/2026/Problems.html)（2026） — Synopsys 提供的验证回归失败归类任务，附题目说明、测试材料与阶段评测结果。
 - [RTLReviewBench](https://github.com/yasirmahmud/RTLReviewBench)（2026-11-15，补录） — 用 114 对经仿真确认的正确与错误 Verilog 模块评测无执行代码审查，分别统计漏报与误拒，并公开模型响应、困难划分和评测代码。 [论文](https://arxiv.org/abs/2611.21678)
 - [SecRTL-Bench](https://github.com/QianPeng369/SecRTL-Bench)（2026） — 以真实 IP 的安全契约构建 413 项漏洞实例，分别评测检测、定位和修复，并提供功能与安全验证包、独立评分器及数据下载入口。 [论文](https://arxiv.org/abs/2611.35437)
+- [Triptych](https://arxiv.org/abs/2612.26821)（2026） — 为六个处理器和 SoC 设计中的 130 个 RTL 缺陷配对根因语句、断言和正反激励，以协同仿真交叉验证，分别评估定位、断言编写与触发能力。
 
 ## PPA 优化与 HLS
 
@@ -40,18 +41,22 @@ description: "RTL、验证、PPA、物理设计、长流程和模拟电路评测
 - [HWRE-Bench](https://arxiv.org/abs/2611.30422)（2026） — 围绕版图、网表和受保护仿真模型设计五类逆向工程任务，以可执行交付物及复制网表零分对照区分行为复现与结构理解；当前报告为四项种子任务的试点。
 - [ICCAD 2025 — Incremental Placement Optimization](https://www.iccad-contest.org/2025/Problems.html)（2025） — NVIDIA 提供门尺寸调整、缓冲插入和单元移动的联合任务，评测详细布局后的增量优化。 [论文页](https://research.nvidia.com/labs/electronic-design-automation/publication/lu2025iccad/)
 - [ICCAD 2026 — LLM-Assisted Netlist Exploration and Transformation](https://www.iccad-contest.org/2026/Problems.html)（2026） — Cadence 提供的 LLM 辅助网表探索与变换任务，附题目说明和测试材料。
+- [LeakAudit](https://arxiv.org/abs/2612.23670)（2026） — 按流程阶段检查物理设计预测特征的可用性，聚类重复输入后重新划分数据，并用轻微扰动下的工具噪声检验预测增益。
 
 ## 综合设计任务与长流程评测
 
 - [Build-A-Chip-Bench](https://chipagents.ai/research/build-a-chip-bench)（2026） — 评测 agent 从工作负载规格完成 GDS 的能力，检查功能、时序、布线和 DRC，再按 PPA 评分。 实时榜单待上线。
 - [ChipBench](https://github.com/zhongkaiyu/ChipBench)（2026） — 覆盖层次化 Verilog 生成、RTL 调试及 Python/SystemC/CXXRTL 参考模型生成。 [论文](https://arxiv.org/abs/2601.21448) ChipAgents 于 11 月 20 日公开 134 项 Verilog 生成与调试任务的审核修订集（补录），部分弱测试仍保留。 [审核修订集](https://huggingface.co/datasets/chipagents/ChipBench-verified)
 - [CLOSER-Bench](https://arxiv.org/abs/2607.16632)（2026） — 以 10 项试验任务比较 spec-to-RTL、RTL-to-GDS 和 spec-to-GDS 流程，研究预算分配与跨阶段修复。
-- [CVDP](https://github.com/NVlabs/cvdp_benchmark)（2025） — 由工程师编写芯片设计与验证任务，涵盖单模块和仓库级工作，并提供 Docker 运行环境。 部分任务使用商业 EDA 工具。 [论文](https://arxiv.org/abs/2506.14074) [数据](https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset) ChipAgents 于 11 月 20 日发布无商业工具子集的规格/测试修订（补录），部分弱测试仍保留。 [审核方法](https://chipagents.ai/research/open-rtl-benchmarks) [Non-agentic 修订集](https://huggingface.co/datasets/chipagents/cvdp-nonagentic-no-commercial-verified) [Agentic 修订集](https://huggingface.co/datasets/chipagents/cvdp-agentic-no-commercial-verified) [Heavy 修订集](https://huggingface.co/datasets/chipagents/cvdp-agentic-heavy-no-commercial-verified)
+- [CVDP](https://github.com/NVlabs/cvdp_benchmark)（2025） — 由工程师编写芯片设计与验证任务，涵盖单模块和仓库级工作，并提供 Docker 运行环境。 部分任务使用商业 EDA 工具。 [论文](https://arxiv.org/abs/2506.14074) [数据](https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset) ChipAgents 于 11 月 20 日发布无商业工具子集的规格/测试修订（补录），部分弱测试仍保留。 [审核方法](https://chipagents.ai/research/open-rtl-benchmarks) [Non-agentic 修订集](https://huggingface.co/datasets/chipagents/cvdp-nonagentic-no-commercial-verified) [Agentic 修订集](https://huggingface.co/datasets/chipagents/cvdp-agentic-no-commercial-verified) [Heavy 修订集](https://huggingface.co/datasets/chipagents/cvdp-agentic-heavy-no-commercial-verified) 12 月 18 日的 CVDP-Verified 用 Python AST 可达性分析审计 v1.1.0 的 872 项任务，提供评分脚本检查与自动修补工具。 [论文](https://arxiv.org/abs/2612.29579) [工具](https://github.com/google/hw-verifier-lint)
 - [IC-Atlas](https://arxiv.org/abs/2612.04375)（2026-11-25，补录） — 以 24 项数字和 9 项模拟 spec-to-layout 任务独立检查功能、物理与版图后指标；OTQ 按累计 CPU 工作积分最佳已验证质量，并以历史检查通过率折扣，衡量优化效率与有效性。
+- [PrimePCB](https://arxiv.org/abs/2612.31262)（2026） — 从打乱元件位置的开源板卡开始联合布局布线，要求设计同时满足制造规则、动态 SPICE 测试、三维外壳配合和布局质量要求。
+- [SiliconBench v1.0](https://arxiv.org/abs/2612.20526)（2026-12-13，补录） — 把 30 个 SystemVerilog 仓库整理为 94 项 Harbor 任务，agent 自建测试，独立容器按任务要求检查功能、综合、门级行为、时序和物理实现。 [项目](https://siliconbench.github.io/)
 
 ## 模拟、混合信号与多模态
 
 - [AMSbench](https://github.com/Why0912/AMSBench)（2025） — 覆盖模拟/混合信号原理图感知、分析和设计的多模态评测。 [数据](https://huggingface.co/datasets/wwhhyy/AMSBench)
+- [AMS-LayoutBench](https://arxiv.org/abs/2612.24915)（2026） — 在 18 个 SKY130 模拟与混合信号网表上按位置和提取图分别评估 DRC 与连通性，物理验证通过后用配对仿真区分局部失配和空间梯度的影响。
 - [AnalogGym](https://github.com/CODA-Team/AnalogGym)（2024） — 提供多类模拟拓扑、规格和仿真测试，支持比较自动尺寸优化方法。
 - [AnalogLayoutWorld](https://arxiv.org/abs/2611.16991)（2026） — 面向模拟版图 agent 的开源评测基准，包含 40 个从固定晶体管级网表生成 GDS 的端到端任务，提供开源 EDA 环境及独立的 DRC/LVS、寄生提取、版图后仿真与版图质量验收。 [代码](https://github.com/Nova-Silicon/AnalogLayoutWorld)
 - [AnalogPortBench](https://github.com/saeidrajabii/AnalogPortBench)（2026） — 评测从 0.18 μm 工艺到 SKY130 的模拟电路迁移，覆盖降压、拓扑调整与不可行规格识别，提供 ngspice 评分流程及多工艺角参考设计。 [论文](https://arxiv.org/abs/2610.33088)
