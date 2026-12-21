@@ -5,9 +5,12 @@
 - [Demystifying the Autoresearch Harness / MLEvolver](https://arxiv.org/abs/2611.28244)（2026-11-21，补录） — 在共享推理预算下拆解上下文与 skill 管理，比较保留可访问的历史实验、滚动摘要及删除无用经验对 MLE-Bench 和 KernelBench 的作用。
 - [Do LLMs 'Speak' RTL?](https://arxiv.org/abs/2612.17157)（2026） — 以十个定向反例和八个密码核，让四种模型判断触发器推断、门控、翻转传播与复位方式，再对照 Cadence Genus 结果分析 RTL 生成和综合语义理解的差距。
 - [Exploring the Agentic Frontier of Verilog Code Generation](https://arxiv.org/abs/2603.19347)（2026） — 在 CVDP 上受控比较提示结构、工具与 agent 封装，分析工具解读和崩溃等失败模式。
+- [Four-Run Logic Synthesis](https://arxiv.org/abs/2612.11467)（2026-12-08，补录） — 在四次综合预算内比较固定配方与根据前两次面积和延迟反馈选择后两次配方的策略，留出电路上的结果未能确定平均面积延迟积收益。
 - [GPU Kernel Library Issues](https://arxiv.org/abs/2611.09280)（2026） — 手工分析 FlashInfer、FlashAttention、Triton、CUTLASS、DeepGEMM、xFormers 和 bitsandbytes 的 300 个高质量 issue，归纳编译构建、运行环境和 kernel 特化约束上的失效模式。
+- [HLS First-Post Diagnosis](https://arxiv.org/abs/2612.27861)（2026） — 从 485 个 FPGA HLS 性能求助案例中选取 120 个已有归因的首帖，比较模型与分类器的根因诊断，并在子集上与人工判断对照。
 - [Human-Centered Agentic AI Workflows for RTL Verification](https://resources.sw.siemens.com/en-GB/white-paper-human-centered-agentic-ai-workflows-for-rtl-verification/) — Siemens 对 RTL 验证中工程师、agent 与确定性工具分工的说明。
 - [Large Language Models for RTL Design](https://arxiv.org/abs/2612.02496)（2026） — 以工具可处理性、功能验证和实现指标分阶段梳理 RTL 生成评测，结合 FPGA、65 nm ASIC 综合与 PID 控制器 RTL-to-GDS 案例讨论可比性和复现要求。
+- [Lean Proof Trust Profile](https://arxiv.org/abs/2612.19369)（2026-12-12，补录） — 回放 12 个硬件项目的 Lean 4 定理，区分内核检查、原生求值和未证假设，并追踪定理覆盖的是抽象模型还是实际设计。 [审计工具](https://github.com/yasirmahmud/lean-hw-trust)
 - [Learn the Interface, Not the Implementation](https://arxiv.org/abs/2610.25881)（2026） — 在 SECDED ECC wrapper 任务中固定数据与形式等价 oracle，对比训练方式和输出表示，研究生成配置再调用确定性 RTL 生成器的价值。
 - [LLM for EDA in Front-End Design](https://arxiv.org/abs/2607.09616)（2026） — 讨论规格理解、HDL、testbench 和高层次综合中的 LLM 能力与限制。
 - [LLMs for EDA: A Survey](https://arxiv.org/abs/2501.09655)（2025） — 梳理 LLM 在 EDA 中的任务、模型适配和评测方法。

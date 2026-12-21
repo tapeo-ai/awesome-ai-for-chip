@@ -3,6 +3,8 @@
 - [Altera–WNC AI-RAN Research Platform](https://www.altera.com/newsroom/altera-wnc-mimo-ai-ran-6g-nvidia)（2026-12-01，补录） — 用 Agilex 7 与 Olympia Bridge 执行 32T32R O-RU 实时数据路径，将 FPGA 遥测接入 NVIDIA AI/ML 训练推理，支持波形、波束与频谱优化研究；平台计划于 2027 年上半年提供。
 - [Atik](https://github.com/AhmedZeer/atik)（2026） — 开源 Rocket Chip RoCC 加速器，用共享定点 MAC mesh 执行矩阵乘和流式在线 softmax 注意力，在 FireSim 周期仿真中通过其基准测试，并单独报告 Sky130 版图面积。 [论文](https://arxiv.org/abs/2611.09522)
 - [AWS Trainium3SR](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)（2026） — 将 Trainium3 与新 SRAM 芯片配合用于低延迟推理，结合 Ergo 模型展示模型–硬件协同设计；12 月 1 日进入有限预览，更多容量与模型适配仍在后续计划中。
+- [BASIL](https://arxiv.org/abs/2612.19859)（2026-12-12，补录） — 让边缘 FPGA 的预填充、DFlash 并行草拟和目标验证共享处理引擎，按片上并行度选推测块长，使每个模型的权重每块只读一次。
+- [BitVLA on an Edge FPGA](https://arxiv.org/abs/2612.23092)（2026） — 在 AMD Kria KV260 板上端到端运行 28.2 亿参数三值视觉语言动作模型，四个引擎流式读取三值矩阵，视觉与语言部分共用整数注意力单元。
 - [Cross-Domain Matrix Engine](https://arxiv.org/abs/2611.03503)（2026） — 让脉动阵列按操作重构为张量式归约，兼顾小规模信号处理矩阵和大规模 DNN 矩阵乘；结构在 Zynq-7020 FPGA 与 ASAP 7 nm 综合中验证。
 - [EdgeALM](https://arxiv.org/abs/2611.30216)（2026） — 联合音频语言模型量化、词表裁剪、卷积/矩阵计算分离和粗粒度 ISA，以 agent 递归优化软硬件，并在 Alveo U50 上验证音频到文本及流式音频推理。
 - [Etched](https://www.etched.com/) — 围绕大模型推理协同设计芯片、机架、互联和软件，介绍低电压推理与集群级内存方案。
@@ -23,6 +25,7 @@
 - [CrossSim](https://github.com/sandialabs/cross-sim) — 评估模拟交叉阵列的器件误差、漂移、噪声和 ADC 等非理想性对算法精度的影响，支持硬件感知训练。
 - [Diffusion Language Models on AIMC](https://arxiv.org/abs/2611.32223)（2026） — 研究延迟 token 确认和去噪步数对存算权重噪声的鲁棒性，在硅测量校准仿真及 16 芯片 28 nm eFlash 集群验证；板上执行线性矩阵运算，其余计算在数字域完成。
 - [DNN+NeuroSim](https://github.com/neurosim/NeuroSim) — 将器件、电路与 DNN 计算结合建模，用于存算一体加速器的精度、性能、能耗和面积评估。
+- [HD-ViT / ChainCIM](https://arxiv.org/abs/2612.27603)（2026） — 将视觉 Transformer 的多层特征绑定与短矩阵链协同设计，在 40 nm 仿真中以 RRAM-eDRAM 电荷共享保留中间结果，用于少样本学习。
 - [IBM AIHWKit / AIHWKit-Lightning](https://github.com/IBM/aihwkit) — 在 PyTorch 中建模模拟存算一体硬件的噪声和非理想性，支持硬件感知训练。 [AIHWKit-Lightning](https://github.com/IBM/aihwkit-lightning)
 - [Isobar](https://arxiv.org/abs/2611.08399)（2026） — 仿真模拟存算的分解、异构执行和互连拓扑，用硅测量与周期级仿真校验代价，再搜索影响通信和端到端延迟的权重映射。
 - [Retraining-Free Analog CIM](https://arxiv.org/abs/2611.08693)（2026） — 用输入中心化与面向阵列的 Hadamard 旋转做共享校准，使预训练模型在 PCM 和 ReRAM 存算阵列上无需重训练权重即可恢复推理精度。

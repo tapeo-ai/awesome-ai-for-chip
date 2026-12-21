@@ -8,12 +8,12 @@
 - [Icarus Verilog](https://github.com/steveicarus/iverilog) — 开源 Verilog 编译与仿真工具，是多项 RTL 生成基准的执行后端。
 - [InFormal](https://github.com/mayurkubavat/informal)（2026） — Rust 形式性质验证器经 svlang 将 SystemVerilog/SVA 降为 Btor2，组合 IC3/BMC 等引擎；显式拒绝未建模结构，并在未预处理模型的新编码上复核内部位级结论，提供 Tcl、GUI 与 MCP 入口。 [论文](https://arxiv.org/abs/2612.05161)
 - [INSTA](https://github.com/NVlabs/INSTA)（2025） — NVIDIA 的 GPU 统计静态时序分析工具，提供可微时序梯度，支持门尺寸调整等物理设计优化。 [论文](https://research.nvidia.com/labs/electronic-design-automation/papers/yichen_INSTA_dac25.pdf)
-- [LibreLane](https://github.com/librelane/librelane) — 基于 OpenLane 2 的可扩展 Python RTL-to-GDS 流程，保存各步骤配置和设计状态；3.0.17 补充手工安装指南与版本清单，并回移 Magic 修复。 [3.0.17 发布](https://github.com/librelane/librelane/releases/tag/3.0.17)
+- [LibreLane](https://github.com/librelane/librelane) — 基于 OpenLane 2 的可扩展 Python RTL-to-GDS 流程，保存各步骤配置和设计状态。3.0.19 修复汇总指标时丢失零值的问题。 [3.0.19 发布](https://github.com/librelane/librelane/releases/tag/3.0.19)
 - [OpenROAD / OpenROAD-flow-scripts](https://github.com/The-OpenROAD-Project/OpenROAD) — 开放物理设计工具及 RTL-to-GDS 流程，为 agent 运行与 PPA 反馈提供基础环境。 [流程与示例](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts)
 - [OpenSTA](https://github.com/parallaxsw/OpenSTA) — 读取门级网表、Liberty、SDC 与寄生参数，执行静态时序分析并生成时序报告。
 - [SymbiYosys](https://github.com/YosysHQ/sby) — 为 Yosys 形式验证流程组织有界与无界性质检查、覆盖率和活性验证。
 - [Verilator](https://www.veripool.org/verilator/) — 将 Verilog/SystemVerilog 编译为 C++/SystemC 仿真模型，提供 lint、仿真和覆盖率反馈。5.054 将分支覆盖从行覆盖中拆出，并扩展 covergroup 与约束随机支持。 [5.054 变更](https://www.veripool.org/guide/latest/changes.html)
-- [Yosys](https://github.com/YosysHQ/yosys) — 开放 RTL 综合框架，可用于可综合性检查、网表生成和 agent 的综合反馈；0.71 新增可复现的设计重排并扩展综合能力，字符串存储改动需插件适配。 [0.71 发布说明](https://github.com/YosysHQ/yosys/releases/tag/v0.71)
+- [Yosys](https://github.com/YosysHQ/yosys) — 开放 RTL 综合框架，用于可综合性检查、网表生成与综合反馈。0.72 推荐以 `prep -formal` 展开形式验证设计，新增 Verilog 循环展开上限及链接 ABC 时的多线程支持。 [0.72 发布说明](https://github.com/YosysHQ/yosys/releases/tag/v0.72)
 
 ## 模拟仿真与版图
 

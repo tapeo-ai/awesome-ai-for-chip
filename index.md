@@ -14,14 +14,14 @@
 
 ## Latest
 
-- **2026-12-11** · [CheckmateRTL](https://arxiv.org/abs/2612.17179) — 将隐藏网表突变用于 testbench 后训练，同时学习激励与功能检查，公开模型、数据及开源工具评测。
-- **2026-12-11** · [HAB / Alloy](https://arxiv.org/abs/2612.16421v2) — 先诊断模型的硬件知识，再以经执行验证的原语与运行时契约支持 kernel 生成，比较静态文档与交互查询。
-- **2026-12-10** · [Synopsys Sentaurus II](https://news.synopsys.com/2026-12-10-Synopsys-Announces-Next-Generation-TCAD-Platform-to-Advance-Semiconductor-R-D-and-Manufacturing) — 将 TCAD、Ansys 多物理场、代理模型和 Autopilot 工作流接入 Python 平台；已早期开放，首批通用能力计划 2027 年初提供。
-- **2026-12-10** · [FlashInfer 0.7.7](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.7) — 将 batch-invariant 模式扩展到 FP8/NVFP4 KV、CUDA Graph、稀疏 MLA 和块缩放 MoE，完善 Blackwell/Rubin 推理路径。
-- **2026-12-10** · [MFlashKV](https://github.com/MiniMax-AI/MFlashKV) — 12 月 7 日宣布开放与 MSA2 协同的 SSD KV 读写引擎，支持 CUDA 与 Ascend 950；10 日新增 GPU 直接访问本地 NVMe。
-- **2026-12-10** · [OptiLean](https://arxiv.org/abs/2612.16515) — 让 agent 同时提出实现与 Lean 证明，通过固定规格和层次契约验收计算阵列功能及最坏完成时间界。
-- **2026-12-09** · [GENIE](https://arxiv.org/abs/2612.15051) — 固定 Coyote v2 shell 接口，连接规格澄清、RTL/HLS 迭代和 Alveo U55C 板上验收。
-- **2026-12-08** · [Cognichip × Macnica](https://www.cognichip.ai/news/macnica-signs-exclusive-distribution-agreement-in-japan-with-cognichip-brings-aci-enterprise-to-japan) — ACI Enterprise 开始在日本提供销售、日语技术支持、PoC 和部署选型服务，属于既有产品的区域开放。
+- **2026-12-18** · [CVDP-Verified](https://arxiv.org/abs/2612.29579) — 审计 CVDP v1.1.0 的评分逻辑，在 749 项可执行任务中发现 61 项可能让错误实现静默通过，公开检查与修补工具。
+- **2026-12-18** · [Post-Synthesis Clock-Constraint Repair](https://arxiv.org/abs/2612.30219) — 用修复轨迹和 STA 反馈训练 Qwen3-8B。在 99 份注入缺陷的 SDC 中，84 份通过约束检查，其中 72 份同时满足规格。
+- **2026-12-17** · [PyTorch 2.16](https://pytorch.org/blog/pytorch-2-16-release-blog/) — 预编译时调优并打包 Triton kernel，服务进程可直接加载编译产物，AOTInductor 模型新增 CUDA Graph 回放。
+- **2026-12-17** · [FlashInfer 0.7.8](https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8) — 在 Rubin 上试验融合 MSA 块打分与 top-k 选择的索引器及 NVFP4 MoE 后端，并扩展 Hopper 的稀疏 MLA 解码。
+- **2026-12-17** · [RTLStrategist](https://arxiv.org/abs/2612.28436) — 训练小模型规划 RTL 工作流，按 EDA 反馈在当前流程内修复代码，或重新规划验证步骤与工具预算。
+- **2026-12-16** · [AMS-LayoutBench](https://arxiv.org/abs/2612.24915) — 在 18 个 SKY130 网表上分项评估版图规则和连通性。77 份无失配时通过的版图中，39 份在加入失配后仍通过。
+- **2026-12-15** · [MFlashKV](https://github.com/MiniMax-AI/MFlashKV) — 在开放独立 CUDA 缓存管理器 PureLRU 后，新增 AMD HIP 与摩尔线程 MUSA 经 RoCEv2 直接发起 NVMe 读写。
+- **2026-12-15** · [Yosys 0.72](https://github.com/YosysHQ/yosys/releases/tag/v0.72) — 新增 `prep -formal` 用于形式验证前的设计展开，支持限制 Verilog 循环展开次数与链接 ABC 时的多线程执行。
 
 ## 目录
 

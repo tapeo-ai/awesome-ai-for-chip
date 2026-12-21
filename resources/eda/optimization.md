@@ -3,11 +3,14 @@
 ## Circuit Representation & Performance Prediction
 
 - [Clock-Mesh GNN Surrogate](https://arxiv.org/abs/2611.01473)（2026） — 用图网络代理 SPICE，预测时钟网格在片上变异下的延迟、slew、skew 和功耗，并据此搜索缓冲方案。
+- [ConformalEDA](https://arxiv.org/abs/2612.23665)（2026） — 按重复样本簇与设计族分析保形预测的覆盖条件，在未见设计上测试重新校准，并量化工具波动对物理设计决策的影响。
 - [DeepGate4](https://github.com/zyzheng17/DeepGate4-ICLR-25)（2025） — 结合 GNN 编码器和稀疏图 Transformer，以门级和图级多任务监督学习大规模 AIG 的功能与结构表示。 [论文](https://arxiv.org/abs/2502.01681)
 - [L2P](https://arxiv.org/abs/2611.38565)（2026-11-28，补录） — 先从版图与寄生提取数据学习实现图和物理量，再用少量带 testbench 的版图后仿真标签对齐电路 QoR，减少模拟版图质量预测的昂贵监督需求。
+- [LibEnc](https://arxiv.org/abs/2612.10689)（2026-12-07，补录） — 从 Liberty 引脚查找表、逻辑功能和静态属性自监督学习组合单元表示，冻结编码器后可直接处理新单元库，供面积、漏电与延迟预测使用。
 - [MFL-HLS](https://arxiv.org/abs/2612.10283)（2026） — 联合学习 HLS、综合后与实现后的跨阶段 QoR 关系，以多保真 GNN 预测资源和性能并筛选 Pareto 配置；研究包含 15 个设计的约 2.9 万组配置。
 - [Multimodal Thermal Solver for 3DICs](https://doi.org/10.1109/MLCAD65511.2025.11189201)（2025） — UMD 与 Synopsys 结合分块热响应学习、多模态映射和线性叠加，预测不同芯片尺寸与功率分布下的热场。 [技术演讲](https://www.ieee-edps.com/archives/2025/c/0400chang.pdf)
 - [Pieceformer](https://arxiv.org/abs/2506.15907)（2025） — Georgia Tech 与 Cadence 结合消息传递、分区图 Transformer 和对比自监督学习，衡量网表相似性并复用设计划分经验。
+- [SPoTT](https://arxiv.org/abs/2612.24533)（2026） — 将 3D/3.5D IC 表示为不规则点云，以功耗和邻点温差驱动图上的自回归温度预测，用于瞬态热分析。
 - [TRACE](https://github.com/zyzheng17/TRACE_DAC26)（2026） — 用按逻辑层级计算的 Transformer 编码 RTL 和网表，通过功能偏移预测与对比学习获得电路表示。 [论文](https://arxiv.org/abs/2509.21886) [数据](https://huggingface.co/datasets/zyzheng23/TRACE_dataset)
 
 ## RTL & Logic Optimization
@@ -55,3 +58,4 @@
 - [LAMP](https://arxiv.org/abs/2610.39882)（2026） — 让 LLM 根据多模态布局检查点组合约束、布局、合法化和轻量评估工具，并重组层次；在两个 SMIC 180 nm 电路上评估版图后性能。
 - [PVTSizing 2.0](https://arxiv.org/abs/2611.22328)（2026） — 以损失引导的更新和 critic 引导的局部细化优化跨 PVT 尺寸；独立数值优化器可由 agent 调用，并可选用 LLM 提供参数关系指导搜索。
 - [Route-Aware EM Surrogate](https://arxiv.org/abs/2611.00409)（2026） — 为同一工艺节点的走线训练可跨匹配网络复用的电磁导纳代理，在商用 65 nm CMOS 上对 LC 匹配网络做版图后无源微调，并以全版图电磁仿真验收。
+- [SRAM Bitcell-Peripheral Co-Optimization](https://arxiv.org/abs/2612.23925)（2026） — 将 SPICE 晶体管级模型缩减到访问行、列及外围电路，离线训练良率估计器，在阵列良率约束下联合搜索位单元、外围尺寸与阵列架构。

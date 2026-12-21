@@ -1,6 +1,7 @@
 ## 搜索与实验框架
 
 - [AlphaEvolve](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/)（2025–2026） — 结合 LLM、程序进化与自动验证优化算法，官方披露了 TPU 算术电路、训练 kernel 和数据中心调度案例。 [后续实践](https://deepmind.google/blog/alphaevolve-impact/)
+- [ArchEval-Bench](https://arxiv.org/abs/2612.21142)（2026） — 为十个体系结构方向构建 15 项开放设计任务，以仿真分开检查功能与性能，多数任务同时提供已发表基线和额外改进的基线。 [项目](https://comp-archeval.org)
 - [ArchGym](https://github.com/srivatsankrishnan/oss-arch-gym)（2023） — 统一搜索算法与架构模拟器接口，用于机器学习驱动的设计空间探索和实验数据收集。 [论文](https://arxiv.org/abs/2306.08888)
 - [BOOMerang](https://arxiv.org/abs/2611.25438)（2026） — 用双向 agent 循环把 BOOM RTL 对齐到 gem5 性能模型，再将模拟器中的微架构特性转回 RTL，连接高层探索与周期级实现验证。
 - [CHIA](https://github.com/ucb-bar/chia)（2026） — 用工作流图和可扩展运行时组织 AI 驱动的硬件/软件协同设计实验，示例覆盖 RTL、gem5 对齐、微架构实现和关键路径优化。 [论文](https://arxiv.org/abs/2606.27350)
@@ -13,6 +14,7 @@
 - [MOSAIC](https://arxiv.org/abs/2611.31733)（2026） — 在不更新语言模型权重的情况下，保存评估经验并交叉组合机制不同的缓存替换策略，以未参与搜索的工作负载检验迁移，并探索预取策略。
 - [NEVA](https://arxiv.org/abs/2611.33346)（2026） — 从论文提取架构概念库，演化自然语言微架构规格并用硬件约束与诊断反馈协调策略，在单核和多核未见工作负载上评估。
 - [PaFeDSE](https://arxiv.org/abs/2610.34838)（2026） — 利用 Pareto 命中与未命中反馈引导乱序处理器微架构搜索，并过滤反复低优先级候选，减少仿真和候选处理开销。
+- [SEED](https://arxiv.org/abs/2612.26037)（2026） — 按指令执行指标和访存模式选取代表性轨迹，让 agent 迭代预取策略、触发条件、元数据和反馈，每轮仿真四个候选并保留改进。
 - [SynerPart](https://arxiv.org/abs/2612.03273)（2026） — 自动建立 RTL 到 gem5 的对应，把物理共布局得到的 die-to-die 延迟反馈到工作负载仿真，再用标签不变的贝叶斯优化联合搜索 chiplet 数量与模块划分。
 
 ## 架构与映射评估
@@ -23,8 +25,10 @@
 - [AUTOPERF](https://arxiv.org/abs/2612.12769)（2026） — 让 agent 从 RTL 证据构建可执行 Arch Event Graph，显式表示指令推进、资源约束与时序归属，由确定性检查和 gem5 执行，再以轨迹定位误差并校准 CPU 性能模型。
 - [FoldSim](https://arxiv.org/abs/2611.26472)（2026） — 将层次 RTL 实例折叠到共享 FPGA 逻辑，保留独立状态并以静态调度和外部 HBM 扩展容量，在单张 Alveo V80 上进行大规模周期精确仿真。
 - [GenZ](https://github.com/abhibambhaniya/GenZ-LLM-Analyzer)（2024） — 分析不同 LLM 推理场景下的算力、存储和通信需求，探索模型特征与平台设计参数的关系。 [论文](https://arxiv.org/abs/2406.01698)
+- [LightWeave](https://arxiv.org/abs/2612.19758)（2026-12-12，补录） — 把光电器件与电路参数转为计算和通信约束，逐层建模分布式 AI 工作负载，分析器件选择对系统瓶颈的影响。
 - [LLMCompass](https://github.com/PrincetonUniversity/LLMCompass)（2024） — 用模型执行、硬件映射与面积成本模型评估 LLM 推理平台，支持芯片参数及系统配置探索。 [论文](https://arxiv.org/abs/2312.03134)
 - [MAESTRO](https://github.com/maestro-project/maestro) — 以数据流与 tiling 描述分析 DNN 加速器的数据复用、性能和硬件成本。
+- [MOCHA](https://arxiv.org/abs/2612.22383)（2026） — 建模混合键合 LLM 加速器不同堆叠和封装方案的制造碳排放，再按 prefill 与 decode 的功耗估算运行排放。
 - [Naviq](https://github.com/UIUC-ChenLab/Naviq)（2026） — 面向 AMD Versal 类 FPGA SoC 的开源周期级模拟器，用 C++ 建模硬化 CPU、内存和 AXI NoC，并通过 Verilator 接入自定义加速器。 [论文](https://arxiv.org/abs/2611.02023)
 - [PHASE](https://arxiv.org/abs/2612.14123)（2026） — 结合物理信息神经网络初始化与灵敏度解析模型，估计 SRAM、RRAM 和 FeFET 电流型 CiM 的互连寄生、器件非线性和漂移对 DNN 精度的影响，用于跨层 DSE。
 - [Prism (Accelerator Cost Models)](https://arxiv.org/abs/2612.10324)（2026） — 用特征–模型图组织解析、混合与黑盒性能预测器，先由数值工具筛选精度达标的快速模型，再按未解决误差调用 LLM 诊断瓶颈并选择补充仿真。
@@ -37,5 +41,6 @@
 ## 集群与工作负载
 
 - [ASTRA-sim](https://github.com/astra-sim/astra-sim) — 联合模拟分布式 AI 的工作负载调度、集合通信与计算/存储/网络架构，支持多层次系统设计探索。 [后续论文](https://arxiv.org/abs/2606.10440)
+- [IterSim](https://arxiv.org/abs/2612.21875)（2026） — 在单张 GPU 上复现本地 kernel 交互，模拟远端 GPU，按实现变化复用测量结果，缩短 agent 迭代分布式训练代码时的评估周期。
 - [MLCommons Chakra](https://github.com/mlcommons/chakra) — 以开放执行图描述 AI workload 的计算、访存、通信和依赖，并提供 trace 转换、生成及仿真衔接工具。 [格式与工具指南](https://github.com/mlcommons/chakra/blob/main/USER_GUIDE.md) [新版论文](https://arxiv.org/abs/2605.11333)
 - [ProtoBridge](https://arxiv.org/abs/2611.30191)（2026） — 在 ns-3 上用操作到数据包及包执行两层抽象建模 LLM 集群协议、争用和依赖，经 H200 NVLink4 与 C500 MetaXLink 测量校验，并构建快速代理模型。
